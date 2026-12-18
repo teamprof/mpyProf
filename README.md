@@ -119,6 +119,8 @@ sequenceDiagram
 
     Note over app: post timer1Hz event every second
 ```
+[![sequence-diagram](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/sequence-diagram.svg)](https://github.com/teamprof/mpyprof/blob/main/assets/sequence-diagram.svg)
+
 
 
 ---
