@@ -39,7 +39,6 @@ The following boards are supported by this project:
 - Hold the **BOOT** button while connecting the device to your computer via USB, then release it once the device is in download mode.
 - Flash the firmware by running the following command in your terminal:
 ```
-cd pyprof
 esptool.py --chip esp32c6 --port /dev/ttyACM0 --baud 921600 write_flash 0x0 ./ESP32_GENERIC_C6-20260824-v1.29.0.bin
 # esptool.py --chip esp32s3 --port /dev/ttyACM0 --baud 921600 write_flash 0x0 ./SEEED_XIAO_ESP32S3-20260824-v1.29.0.bin
 # esptool.py --chip esp32c3 --port /dev/ttyACM0 --baud 921600 write_flash 0x0 ./SEEED_XIAO_ESP32C3-20260824-v1.29.0.bin
@@ -82,29 +81,29 @@ mpremote mip install ./package.json
 If everything goes smoothly, you should see the following screen.  
 
 ### DFRobot FireBeetle 2 ESP32-C6 IoT Development Board
-[![upload-esp32c6](./assets/upload-esp32c6.png)](https://github.com/teamprof/pyprof/blob/main/assets/upload-esp32c6.png)
+[![upload-esp32c6](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/upload-esp32c6.png)](https://github.com/teamprof/mpyprof/blob/main/assets/upload-esp32c6.png)
 
 ### Seeed Studio Xiao ESP32C3
-[![upload-esp32c3](./assets/upload-esp32c3.png)](https://github.com/teamprof/pyprof/blob/main/assets/upload-esp32c3.png)
+[![upload-esp32c3](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/upload-esp32c3.png)](https://github.com/teamprof/mpyprof/blob/main/assets/upload-esp32c3.png)
 
 ### Pi Pico / Pico 2
-[![upload-pico](./assets/upload-pico.png)](https://github.com/teamprof/pyprof/blob/main/assets/upload-pico.png)
+[![upload-pico](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/upload-pico.png)](https://github.com/teamprof/mpyprof/blob/main/assets/upload-pico.png)
 
 ### ProMicro nRF52840
-[![upload-promicro](./assets/upload-promicro.png)](https://github.com/teamprof/pyprof/blob/main/assets/upload-promicro.png)
+[![upload-promicro](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/upload-promicro.png)](https://github.com/teamprof/mpyprof/blob/main/assets/upload-promicro.png)
 
 - Press F5 (Run current script)
 ### DFRobot FireBeetle 2 ESP32-C6 IoT Development Board
-[![run-esp32c6](./assets/run-esp32c6.png)](https://github.com/teamprof/pyprof/blob/main/assets/run-esp32c6.png)
+[![run-esp32c6](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/run-esp32c6.png)](https://github.com/teamprof/mpyprof/blob/main/assets/run-esp32c6.png)
 
 ### Seeed Studio Xiao ESP32C3
-[![run-esp32c3](./assets/run-esp32c3.png)](https://github.com/teamprof/pyprof/blob/main/assets/run-esp32c3.png)
+[![run-esp32c3](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/run-esp32c3.png)](https://github.com/teamprof/mpyprof/blob/main/assets/run-esp32c3.png)
 
 ### Pi Pico / Pico 2
-[![run-pico](./assets/run-pico.png)](https://github.com/teamprof/pyprof/blob/main/assets/run-pico.png)
+[![run-pico](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/run-pico.png)](https://github.com/teamprof/mpyprof/blob/main/assets/run-pico.png)
 
 ### ProMicro nRF52840
-[![run-promicro](./assets/run-promicro.png)](https://github.com/teamprof/pyprof/blob/main/assets/run-promicro.png)
+[![run-promicro](https://raw.githubusercontent.com/teamprof/mpyprof/main/assets/run-promicro.png)](https://github.com/teamprof/mpyprof/blob/main/assets/run-promicro.png)
 
 
 ---
